@@ -26,7 +26,7 @@ public class StudentController {
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<Student> getStudent(@PathVariable Long id)
+    public ResponseEntity<Student> getStudent(@PathVariable("id") Long id)
     {
         Student response = studentService.getStudent(id);
         if(response == null)
